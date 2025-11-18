@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huff & Puff - Restaurant Experience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-image {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(-5deg); }
+            50% { transform: translateY(-20px) rotate(-5deg); }
+        }
+        
+        .leaf {
+            animation: fall 4s ease-in-out infinite;
+        }
+        
+        @keyframes fall {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(10px) rotate(10deg); }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-gray-900/95 backdrop-blur-sm z-50 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center">
+                        <span class="text-2xl">🌿</span>
+                    </div>
+                    <span class="text-2xl font-bold">Codcentral Eats</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-green-500 transition">Home</a>
+                    <a href="#menu" class="hover:text-green-500 transition">Menu</a>
+                    <a href="#about" class="hover:text-green-500 transition">About Us</a>
+                    <a href="#contact" class="hover:text-green-500 transition">Contact</a>
+                </div>
+                
+                <button class="bg-red-600 hover:bg-red-700 px-6 py-2 rounded-full transition">
+                    Sign Up
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="min-h-screen pt-24 px-6 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="space-y-6">
+                    <h1 class="text-6xl md:text-7xl font-bold leading-tight">
+                        it's not just<br>
+                        Food. it's an<br>
+                        <span class="text-green-500">Experience.</span>
+                    </h1>
+                    
+                    <div class="flex space-x-4">
+                        <button class="bg-red-600 hover:bg-red-700 px-8 py-3 rounded-full transition">
+                            View menu
+                        </button>
+                        <button class="border border-white hover:bg-white hover:text-gray-900 px-8 py-3 rounded-full transition">
+                            Book A table
+                        </button>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4 pt-4">
+                        <div class="flex -space-x-2">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" class="w-10 h-10 rounded-full border-2 border-gray-900" alt="Customer">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" class="w-10 h-10 rounded-full border-2 border-gray-900" alt="Customer">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100" class="w-10 h-10 rounded-full border-2 border-gray-900" alt="Customer">
+                        </div>
+                        <div class="flex text-yellow-500">
+                            ★★★★★
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Content - Hero Image -->
+                <div class="relative">
+                    <div class="hero-image relative z-10">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" 
+                             class="rounded-full w-full max-w-lg mx-auto shadow-2xl" 
+                             alt="Delicious food bowl">
+                    </div>
+                    <div class="absolute top-10 right-10 leaf">
+                        <span class="text-6xl">🌿</span>
+                    </div>
+                    <div class="absolute bottom-20 left-10 leaf" style="animation-delay: 1s;">
+                        <span class="text-5xl">🍅</span>
+                    </div>
+                    <div class="absolute top-40 left-0 leaf" style="animation-delay: 2s;">
+                        <span class="text-4xl">🌿</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-5xl font-bold mb-4">Our Popular <span class="text-green-500">Dishes</span></h2>
+                <p class="text-xl text-gray-400">Handcrafted with love and fresh ingredients</p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-6">
+                <!-- Item 1 -->
+                <div class="bg-gray-800 rounded-3xl overflow-hidden hover:transform hover:scale-105 transition">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" 
+                         class="w-full h-48 object-cover" 
+                         alt="Pepperoni pizza">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Pepperoniie</h3>
+                        <div class="flex items-center justify-between">
+                            <span class="text-red-500 font-bold text-xl">sh499</span>
+                            <button class="bg-red-600 hover:bg-red-700 p-2 rounded-full transition">
+                                <span class="text-xl">🛒</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-gray-800 rounded-3xl overflow-hidden hover:transform hover:scale-105 transition">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400" 
+                         class="w-full h-48 object-cover" 
+                         alt="Bacon stuffed">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Bacon Stuffed</h3>
+                        <div class="flex items-center justify-between">
+                            <span class="text-red-500 font-bold text-xl">sh599</span>
+                            <button class="bg-red-600 hover:bg-red-700 p-2 rounded-full transition">
+                                <span class="text-xl">🛒</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-gray-800 rounded-3xl overflow-hidden hover:transform hover:scale-105 transition">
+                    <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=400" 
+                         class="w-full h-48 object-cover" 
+                         alt="Pepperoni pizza">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Pepperoniie</h3>
+                        <div class="flex items-center justify-between">
+                            <span class="text-red-500 font-bold text-xl">sh499</span>
+                            <button class="bg-red-600 hover:bg-red-700 p-2 rounded-full transition">
+                                <span class="text-xl">🛒</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-gray-800 rounded-3xl overflow-hidden hover:transform hover:scale-105 transition">
+                    <img src="https://images.unsplash.com/photo-1547496502-affa22d38842?w=400" 
+                         class="w-full h-48 object-cover" 
+                         alt="Bacon stuffed">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Bacon Stuffed</h3>
+                        <div class="flex items-center justify-between">
+                            <span class="text-red-500 font-bold text-xl">sh599</span>
+                            <button class="bg-red-600 hover:bg-red-700 p-2 rounded-full transition">
+                                <span class="text-xl">🛒</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 px-6 bg-gray-950">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold mb-4">About <span class="text-green-500">Us</span></h2>
+                <p class="text-xl text-gray-400">Crafting culinary experiences since 2020</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600" 
+                         class="rounded-3xl shadow-2xl" 
+                         alt="Restaurant interior">
+                </div>
+                <div class="space-y-6">
+                    <h3 class="text-4xl font-bold">Our Story</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">
+                        Codcentral Eats began with a simple vision: to create more than just meals, but memorable experiences. 
+                        Our passionate chefs blend traditional recipes with modern innovation, using only the freshest, 
+                        locally-sourced ingredients.
+                    </p>
+                    <p class="text-gray-300 text-lg leading-relaxed">
+                        Every dish tells a story, every flavor creates a memory. We believe that great food brings people 
+                        together, and our mission is to make every visit unforgettable.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-800 p-8 rounded-3xl text-center">
+                    <div class="text-5xl mb-4"></div>
+                    <h4 class="text-2xl font-bold mb-3">Expert Chefs</h4>
+                    <p class="text-gray-400">Our team of award-winning chefs brings decades of culinary expertise</p>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-3xl text-center">
+                    <div class="text-5xl mb-4"></div>
+                    <h4 class="text-2xl font-bold mb-3">Fresh Ingredients</h4>
+                    <p class="text-gray-400">We source organic, local produce to ensure the highest quality</p>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-3xl text-center">
+                    <div class="text-5xl mb-4"></div>
+                    <h4 class="text-2xl font-bold mb-3">5-Star Service</h4>
+                    <p class="text-gray-400">Exceptional hospitality that makes every guest feel special</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold mb-4">Contact <span class="text-green-500">Us</span></h2>
+                <p class="text-xl text-gray-400">We'd love to hear from you</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-gray-800 p-8 rounded-3xl">
+                    <h3 class="text-3xl font-bold mb-6">Send us a message</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Full Name</label>
+                            <input type="text" class="w-full bg-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Dennis">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Email</label>
+                            <input type="email" class="w-full bg-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="dennis@example.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Phone</label>
+                            <input type="tel" class="w-full bg-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="+1 234 567 8900">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Message</label>
+                            <textarea rows="4" class="w-full bg-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Tell us how we can help..."></textarea>
+                        </div>
+                        <button class="w-full bg-red-600 hover:bg-red-700 py-3 rounded-full transition font-semibold">
+                            Send Message
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600" 
+                             class="rounded-3xl shadow-2xl mb-8" 
+                             alt="Restaurant">
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-3xl">
+                        <h4 class="text-2xl font-bold mb-4">Visit Us</h4>
+                        <div class="space-y-4 text-gray-300">
+                            <div class="flex items-start space-x-3">
+                                <span class="text-2xl">📍</span>
+                                <div>
+                                    <p class="font-semibold">Address</p>
+                                    <p>123 Culinary Street, Food District</p>
+                                    <p>Nairobi, Kenya</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <span class="text-2xl">📞</span>
+                                <div>
+                                    <p class="font-semibold">Phone</p>
+                                    <p>+254 717 883147</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <span class="text-2xl">✉️</span>
+                                <div>
+                                    <p class="font-semibold">Email</p>
+                                    <p>work.codcentral@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <span class="text-2xl">🕐</span>
+                                <div>
+                                    <p class="font-semibold">Hours</p>
+                                    <p>Mon-Fri: 11:00 AM - 10:00 PM</p>
+                                    <p>Sat-Sun: 10:00 AM - 11:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-gray-800 hover:bg-gray-700 p-4 rounded-full transition">
+                            <span class="text-2xl"></span>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-gray-700 p-4 rounded-full transition">
+                            <span class="text-2xl"></span>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-gray-700 p-4 rounded-full transition">
+                            <span class="text-2xl"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 py-8 px-6">
+        <div class="max-w-7xl mx-auto text-center text-gray-400">
+            <p>&copy; 2025 Codcentral Studios. All rights reserved. Made with ❤️ and 🌿</p>
+        </div>
+    </footer>
+</body>
+</html>
